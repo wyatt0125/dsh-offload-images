@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Manual image offload",
+    "description": "Adds /offload-images to a session: report how many request-visible images the conversation carries, preview an oldest-first offload plan, and commit it with an explicit confirmation. Uses the existing image/offload event, so manual and automatic offloads behave identically. Attachments, attachment ids, and history messages are never deleted or rewritten.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "手动图片卸载",
+    "description": "为会话增加 /offload-images：查看当前请求可见的图片数量、按最早优先预览卸载计划，并在显式确认后执行。复用已有 image/offload 事件，手动与自动卸载行为一致；不删除附件、不改附件 ID、不改写历史消息。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

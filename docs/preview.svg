@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Older images become placeholder rows while the newest images stay in the request">
+  <rect x="0" y="0" width="640" height="300" fill="#12161f"/>
+  <rect x="36" y="40" width="250" height="220" rx="14" fill="none" stroke="#3c4a63" stroke-width="2"/>
+  <rect x="60" y="66" width="202" height="52" rx="8" fill="none" stroke="#5B8DEF" stroke-width="2"/>
+  <circle cx="86" cy="86" r="9" fill="#5B8DEF" opacity="0.55"/>
+  <path d="M68 110 104 88 132 110" fill="none" stroke="#5B8DEF" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M150 84h96M150 98h72" stroke="#5B8DEF" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+  <rect x="60" y="130" width="202" height="52" rx="8" fill="none" stroke="#5B8DEF" stroke-width="2"/>
+  <circle cx="86" cy="150" r="9" fill="#5B8DEF" opacity="0.55"/>
+  <path d="M68 174 104 152 132 174" fill="none" stroke="#5B8DEF" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M150 148h96M150 162h72" stroke="#5B8DEF" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+  <rect x="60" y="194" width="202" height="52" rx="8" fill="none" stroke="#5B8DEF" stroke-width="2"/>
+  <circle cx="86" cy="214" r="9" fill="#5B8DEF" opacity="0.55"/>
+  <path d="M68 238 104 216 132 238" fill="none" stroke="#5B8DEF" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M150 212h96M150 226h72" stroke="#5B8DEF" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+  <path d="M304 150h44" stroke="#7c93b8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M336 138 350 150 336 162" fill="none" stroke="#7c93b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="362" y="40" width="242" height="220" rx="14" fill="none" stroke="#3c4a63" stroke-width="2"/>
+  <rect x="386" y="66" width="194" height="46" rx="8" fill="none" stroke="#6f7f9a" stroke-width="2" stroke-dasharray="6 6"/>
+  <path d="M404 89h158" stroke="#6f7f9a" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <rect x="386" y="124" width="194" height="46" rx="8" fill="none" stroke="#6f7f9a" stroke-width="2" stroke-dasharray="6 6"/>
+  <path d="M404 147h158" stroke="#6f7f9a" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <rect x="386" y="182" width="194" height="64" rx="8" fill="none" stroke="#5B8DEF" stroke-width="2"/>
+  <circle cx="414" cy="206" r="9" fill="#5B8DEF" opacity="0.55"/>
+  <path d="M396 234 432 212 460 234" fill="none" stroke="#5B8DEF" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M476 208h84M476 222h58" stroke="#5B8DEF" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+</svg>

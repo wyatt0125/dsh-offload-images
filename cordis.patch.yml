@@ -1,0 +1,8 @@
+# dsh-offload-images bundle patch.
+#
+# Inserts one Host plugin row. The plugin owns no configuration: it only adds
+# the /offload-images command and reuses the image/offload event declared by
+# @deepseek-ai/dsh-compaction-image-offload, so there is nothing to tune.
+- insert:
+    - id: offload-images
+      name: dsh-offload-images
