@@ -4,6 +4,10 @@
   "private": true,
   "type": "module",
   "description": "Manual image offload for a DSH agent session: /offload-images reports image context, previews an oldest-first plan, and commits it through the existing image/offload event.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wyatt0125/dsh-offload-images.git"
+  },
   "main": "./index.js",
   "exports": {
     ".": "./index.js",
