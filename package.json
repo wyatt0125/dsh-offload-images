@@ -1,6 +1,6 @@
 {
   "name": "dsh-offload-images",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "type": "module",
   "description": "Manual image offload for a DSH agent session: /offload-images reports image context, previews an oldest-first plan, and commits it through the existing image/offload event.",
   "repository": {
