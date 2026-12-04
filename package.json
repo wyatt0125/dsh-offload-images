@@ -1,7 +1,6 @@
 {
   "name": "dsh-offload-images",
   "version": "1.0.0",
-  "private": true,
   "type": "module",
   "description": "Manual image offload for a DSH agent session: /offload-images reports image context, previews an oldest-first plan, and commits it through the existing image/offload event.",
   "repository": {
@@ -22,7 +21,8 @@
     "locale/*.json",
     "docs",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "test"
   ],
   "dsh": {
     "bundle": {
@@ -31,5 +31,9 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
   }
 }
